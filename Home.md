@@ -1,0 +1,3 @@
+Welcome to the ajaxUploadFile_jquery wiki!
+
+jquery ajaxuploadFile 是本人发现在应用过程中有单，多文件上传，并且回显，现目前有很多使用iframe进行异步提交的插件，我现在写的插件可以实现利用html5 web Api 先实现文件的回显然后点击上传，现目前还没有添加删除的操作，接下来再2.0版本里面我将会添加可以删除的功能，敬请期待
